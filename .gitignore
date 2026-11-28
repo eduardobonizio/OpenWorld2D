@@ -1,0 +1,8 @@
+# Godot
+.godot/
+*.translation
+.import/
+export_presets.cfg
+*.tmp
+# Claude Code local
+.claude/settings.local.json

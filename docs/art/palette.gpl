@@ -1,0 +1,37 @@
+GIMP Palette
+Name: Game M0 Final (32)
+Columns: 8
+# Paleta final do M0. Base: ART_BIBLE secao 4. Compativel com Aseprite/GIMP/Krita.
+# Ordem: contorno | terra | grama | pedra | madeira/UI | pele | VFX/magia | combate
+ 20  16  19	Contorno 141013
+216 161  88	Terra luz D8A158
+185 125  59	Terra media B97D3B
+142  91  43	Terra sombra 8E5B2B
+242 217 160	Areia F2D9A0
+166 214  90	Grama luz A5D65A
+101 168  68	Grama media 65A844
+ 61 122  53	Grama sombra 3D7A35
+ 30  68  39	Grama escura 1E4427
+217 212 200	Pedra clara D9D4C8
+139 145 150	Pedra media 8B9196
+ 90  96 102	Pedra sombra 5A6066
+ 56  60  66	Pedra escura 383C42
+122  73  40	Madeira 7A4928
+ 74  43  24	Madeira escura 4A2B18
+140  94  53	Bronze UI 8C5E35
+ 77  49  30	Couro UI 4D311E
+240 184 140	Pele luz F0B88C
+196 122  90	Pele sombra C47A5A
+ 46 143 107	Verde-azulado 2E8F6B
+ 63 167 214	Agua 3FA7D6
+ 31  90 140	Agua funda 1F5A8C
+255 255 255	Nucleo branco FFFFFF
+ 92 238 255	Ciano VFX 5CEEFF
+ 20 136 255	Azul VFX 1488FF
+176  76 255	Roxo magia B04CFF
+ 90  31 160	Roxo escuro 5A1FA0
+255 242 176	Brilho quente FFF2B0
+255 210  63	Amarelo crit FFD23F
+255 138  43	Laranja fogo FF8A2B
+255  36  36	Vermelho hit FF2424
+179  32  46	Vermelho escuro B3202E

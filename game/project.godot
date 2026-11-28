@@ -1,0 +1,41 @@
+; Engine configuration file. Godot 4.3+ (Compatibility / GLES3).
+; M0 - Fundacao desktop. Ver docs/GAME_PLAN.md e docs/art/ART_BIBLE.md.
+
+config_version=5
+
+[application]
+
+config/name="Game (M0)"
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+config/icon=""
+
+[autoload]
+
+I18n="*res://autoload/i18n.gd"
+InputSetup="*res://autoload/input_setup.gd"
+ScreenScaler="*res://autoload/screen_scaler.gd"
+UiTheme="*res://autoload/ui_theme.gd"
+
+[display]
+
+window/size/viewport_width=640
+window/size/viewport_height=360
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="viewport"
+window/stretch/aspect="keep"
+window/stretch/scale_mode="integer"
+
+[internationalization]
+
+locale/fallback="pt_BR"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/canvas_textures/default_texture_filter=0
+2d/snap/snap_2d_transforms_to_pixel=true
+2d/snap/snap_2d_vertices_to_pixel=true
+environment/defaults/default_clear_color=Color(0.0784314, 0.0627451, 0.0745098, 1)
